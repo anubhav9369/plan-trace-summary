@@ -1,0 +1,106 @@
+{
+  "steps": 4,
+  "events": 8,
+  "first_ts": "2026-12-01T09:00:00Z",
+  "last_ts": "2026-12-01T09:08:00Z",
+  "span_seconds": 480.0,
+  "modalities": [
+    "audio",
+    "image",
+    "text"
+  ],
+  "kind_counts": {
+    "approve": 1,
+    "draft": 1,
+    "extract": 1,
+    "fetch": 1,
+    "screenshot": 2,
+    "send": 1,
+    "voice-note": 1
+  },
+  "decisions": 1,
+  "per_step": [
+    {
+      "step_id": "s1",
+      "events": 2,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "kinds": [
+        "fetch",
+        "screenshot"
+      ],
+      "first_ts": "2026-12-01T09:00:00Z",
+      "last_ts": "2026-12-01T09:01:10Z",
+      "duration_seconds": 70.0,
+      "decisions": [],
+      "missing_refs": 0
+    },
+    {
+      "step_id": "s2",
+      "events": 2,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "kinds": [
+        "extract",
+        "screenshot"
+      ],
+      "first_ts": "2026-12-01T09:02:00Z",
+      "last_ts": "2026-12-01T09:03:30Z",
+      "duration_seconds": 90.0,
+      "decisions": [],
+      "missing_refs": 0
+    },
+    {
+      "step_id": "s3",
+      "events": 3,
+      "modalities": [
+        "audio",
+        "text"
+      ],
+      "kinds": [
+        "approve",
+        "draft",
+        "voice-note"
+      ],
+      "first_ts": "2026-12-01T09:05:00Z",
+      "last_ts": "2026-12-01T09:06:30Z",
+      "duration_seconds": 90.0,
+      "decisions": [
+        "approve"
+      ],
+      "missing_refs": 1
+    },
+    {
+      "step_id": "s4",
+      "events": 1,
+      "modalities": [
+        "text"
+      ],
+      "kinds": [
+        "send"
+      ],
+      "first_ts": "2026-12-01T09:08:00Z",
+      "last_ts": "2026-12-01T09:08:00Z",
+      "duration_seconds": 0.0,
+      "decisions": [],
+      "missing_refs": 0
+    }
+  ],
+  "gaps": [
+    {
+      "step_id": "s3",
+      "type": "missing-evidence-ref",
+      "detail": "1 event(s) with no evidence ref"
+    },
+    {
+      "step_id": "s4",
+      "type": "single-modality-irreversible",
+      "detail": "irreversible step proven by ['text'] only"
+    }
+  ],
+  "verdict": "GAPS"
+}
